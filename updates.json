@@ -1,7 +1,18 @@
 {
-  "addons": {
-    "slate-newtab@rayan.local": {
-      "updates": []
-    }
-  }
+    "addons":  {
+                   "slate-newtab@rayan.local":  {
+                                                    "updates":  [
+                                                                    {
+                                                                        "version":  "0.6.11",
+                                                                        "update_link":  "https://thunderstormprod.github.io/Slate-Updates/Slate-0.6.11.xpi",
+                                                                        "update_hash":  "sha256:8367e1f9c803ab3d512a2d887f4485b3ea53e13c671f25525a15739014094635",
+                                                                        "applications":  {
+                                                                                             "gecko":  {
+                                                                                                           "strict_min_version":  "140.0"
+                                                                                                       }
+                                                                                         }
+                                                                    }
+                                                                ]
+                                                }
+               }
 }
