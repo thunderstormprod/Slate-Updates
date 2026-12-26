@@ -3,9 +3,9 @@
                    "slate-newtab@rayan.local":  {
                                                     "updates":  [
                                                                     {
-                                                                        "version":  "0.6.13",
-                                                                        "update_link":  "https://thunderstormprod.github.io/Slate-Updates/Slate-0.6.13.xpi",
-                                                                        "update_hash":  "sha256:d09c38ba6ab86b3e05b5f9c1bb1549a0c5877dabb2c5272721bd9131b20ac0ca",
+                                                                        "version":  "0.6.14",
+                                                                        "update_link":  "https://thunderstormprod.github.io/Slate-Updates/Slate-0.6.14.xpi",
+                                                                        "update_hash":  "sha256:4467ffdc4e1fadea9db04332035d6427f89817d7e2a374d743af51b97456ae1f",
                                                                         "applications":  {
                                                                                              "gecko":  {
                                                                                                            "strict_min_version":  "140.0"
